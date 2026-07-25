@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<configuration>
+
+    <!-- Default Spring Boot -->
+    <include resource="org/springframework/boot/logging/logback/base.xml"/>
+
+    <!-- Console -->
+    <appender name="CONSOLE"
+              class="ch.qos.logback.core.ConsoleAppender">
+
+        <encoder>
+            <pattern>
+                %d{yyyy-MM-dd HH:mm:ss} %-5level [%thread] %logger{36} - %msg%n
+            </pattern>
+        </encoder>
+
+    </appender>
+
+    <!-- Logstash -->
+    <appender name="LOGSTASH"
+              class="net.logstash.logback.appender.LogstashTcpSocketAppender">
+
+        <destination>${LOGSTASH_HOST:-logstash}:5000</destination>
+
+        <encoder
+                class="net.logstash.logback.encoder.LoggingEventCompositeJsonEncoder">
+
+            <providers>
+
+                <timestamp/>
+
+                <pattern>
+
+                    <pattern>
+                        {
+                        "service":"${spring.application.name:-auth-service}",
+                        "level":"%level",
+                        "thread":"%thread",
+                        "logger":"%logger",
+                        "message":"%message"
+                        }
+                    </pattern>
+
+                </pattern>
+
+                <stackTrace/>
+
+            </providers>
+
+        </encoder>
+
+    </appender>
+
+    <root level="INFO">
+
+        <appender-ref ref="CONSOLE"/>
+
+        <!-- Nanti otomatis aktif kalau Logstash hidup -->
+        <appender-ref ref="LOGSTASH"/>
+
+    </root>
+
+</configuration>

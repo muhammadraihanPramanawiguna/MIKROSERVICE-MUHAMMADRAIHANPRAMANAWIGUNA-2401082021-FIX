@@ -1,0 +1,99 @@
+2026-07-12T00:22:39.758+07:00  INFO 15428 --- [eureka-server] [main] r.server.eureka.EurekaApplicationTests   : Starting EurekaApplicationTests using Java 21.0.11 with PID 15428 (started by acer in E:\MIKROSERVIS FIX\monitoring\eureka)
+2026-07-12T00:22:39.761+07:00  INFO 15428 --- [eureka-server] [main] r.server.eureka.EurekaApplicationTests   : No active profile set, falling back to 1 default profile: "default"
+2026-07-12T00:22:40.923+07:00  INFO 15428 --- [eureka-server] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=9f31c43e-5658-3611-ab6b-6789acee914a
+2026-07-12T00:22:41.383+07:00  INFO 15428 --- [eureka-server] [main] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2026-07-12T00:22:42.938+07:00  INFO 15428 --- [eureka-server] [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-07-12T00:22:44.604+07:00  INFO 15428 --- [eureka-server] [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-07-12T00:22:44.674+07:00  WARN 15428 --- [eureka-server] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-07-12T00:22:44.882+07:00  INFO 15428 --- [eureka-server] [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-07-12T00:22:44.909+07:00  INFO 15428 --- [eureka-server] [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-07-12T00:22:44.909+07:00  INFO 15428 --- [eureka-server] [main] com.netflix.discovery.DiscoveryClient    : Client configured to neither register nor query for data.
+2026-07-12T00:22:44.912+07:00  INFO 15428 --- [eureka-server] [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1783790564911 with initial instances count: 0
+2026-07-12T00:22:44.960+07:00  INFO 15428 --- [eureka-server] [main] c.n.eureka.DefaultEurekaServerContext    : Initializing ...
+2026-07-12T00:22:44.961+07:00  WARN 15428 --- [eureka-server] [main] c.n.eureka.cluster.PeerEurekaNodes       : The replica size seems to be empty. Check the route 53 DNS Registry
+2026-07-12T00:22:44.970+07:00  INFO 15428 --- [eureka-server] [main] c.n.e.registry.AbstractInstanceRegistry  : Finished initializing remote region registries. All known remote regions: []
+2026-07-12T00:22:44.972+07:00  INFO 15428 --- [eureka-server] [main] c.n.eureka.DefaultEurekaServerContext    : Initialized
+2026-07-12T00:22:45.092+07:00  INFO 15428 --- [eureka-server] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 18 endpoints beneath base path '/actuator'
+2026-07-12T00:22:45.157+07:00  INFO 15428 --- [eureka-server] [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application EUREKA-SERVER with eureka with status UP
+2026-07-12T00:22:45.169+07:00  INFO 15428 --- [eureka-server] [main] r.server.eureka.EurekaApplicationTests   : Started EurekaApplicationTests in 7.258 seconds (process running for 8.743)
+2026-07-12T00:22:45.176+07:00  INFO 15428 --- [eureka-server] [Thread-12] o.s.c.n.e.server.EurekaServerBootstrap   : isAws returned false
+2026-07-12T00:22:45.176+07:00  INFO 15428 --- [eureka-server] [Thread-12] o.s.c.n.e.server.EurekaServerBootstrap   : Initialized server context
+2026-07-12T00:22:45.176+07:00  INFO 15428 --- [eureka-server] [Thread-12] c.n.e.r.PeerAwareInstanceRegistryImpl    : Got 1 instances from neighboring DS node
+2026-07-12T00:22:45.177+07:00  INFO 15428 --- [eureka-server] [Thread-12] c.n.e.r.PeerAwareInstanceRegistryImpl    : Renew threshold is: 1
+2026-07-12T00:22:45.177+07:00  INFO 15428 --- [eureka-server] [Thread-12] c.n.e.r.PeerAwareInstanceRegistryImpl    : Changing status to UP
+2026-07-12T00:22:45.179+07:00  INFO 15428 --- [eureka-server] [Thread-12] e.s.EurekaServerInitializerConfiguration : Started Eureka Server
+2026-07-12T00:22:46.287+07:00  INFO 15428 --- [eureka-server] [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application EUREKA-SERVER with eureka with status DOWN
+2026-07-12T00:22:46.289+07:00  INFO 15428 --- [eureka-server] [SpringApplicationShutdownHook] o.s.c.n.e.server.EurekaServerBootstrap   : Shutting down Eureka Server..
+2026-07-12T00:22:46.292+07:00  INFO 15428 --- [eureka-server] [SpringApplicationShutdownHook] c.n.eureka.DefaultEurekaServerContext    : Shutting down ...
+2026-07-12T00:22:46.293+07:00  INFO 15428 --- [eureka-server] [SpringApplicationShutdownHook] c.n.eureka.DefaultEurekaServerContext    : Shut down
+2026-07-12T00:22:46.294+07:00  INFO 15428 --- [eureka-server] [SpringApplicationShutdownHook] o.s.c.n.e.server.EurekaServerBootstrap   : Eureka Service is now shutdown...
+2026-07-12T00:22:46.295+07:00  INFO 15428 --- [eureka-server] [SpringApplicationShutdownHook] c.n.eureka.DefaultEurekaServerContext    : Shutting down ...
+2026-07-12T00:22:46.295+07:00  INFO 15428 --- [eureka-server] [SpringApplicationShutdownHook] c.n.eureka.DefaultEurekaServerContext    : Shut down
+2026-07-12T00:22:46.306+07:00  INFO 15428 --- [eureka-server] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2026-07-12T00:22:46.306+07:00  INFO 15428 --- [eureka-server] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2026-07-12T00:42:25.340+07:00  INFO 14704 --- [eureka-server] [main] r.server.eureka.EurekaApplicationTests   : Starting EurekaApplicationTests using Java 21.0.11 with PID 14704 (started by acer in E:\MIKROSERVIS FIX\monitoring\eureka)
+2026-07-12T00:42:25.349+07:00  INFO 14704 --- [eureka-server] [main] r.server.eureka.EurekaApplicationTests   : No active profile set, falling back to 1 default profile: "default"
+2026-07-12T00:42:28.793+07:00  INFO 14704 --- [eureka-server] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=9f31c43e-5658-3611-ab6b-6789acee914a
+2026-07-12T00:42:30.504+07:00  INFO 14704 --- [eureka-server] [main] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2026-07-12T00:42:32.406+07:00  INFO 14704 --- [eureka-server] [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-07-12T00:42:34.215+07:00  INFO 14704 --- [eureka-server] [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-07-12T00:42:34.291+07:00  WARN 14704 --- [eureka-server] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-07-12T00:42:34.554+07:00  INFO 14704 --- [eureka-server] [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-07-12T00:42:34.575+07:00  INFO 14704 --- [eureka-server] [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-07-12T00:42:34.576+07:00  INFO 14704 --- [eureka-server] [main] com.netflix.discovery.DiscoveryClient    : Client configured to neither register nor query for data.
+2026-07-12T00:42:34.578+07:00  INFO 14704 --- [eureka-server] [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1783791754577 with initial instances count: 0
+2026-07-12T00:42:34.627+07:00  INFO 14704 --- [eureka-server] [main] c.n.eureka.DefaultEurekaServerContext    : Initializing ...
+2026-07-12T00:42:34.629+07:00  WARN 14704 --- [eureka-server] [main] c.n.eureka.cluster.PeerEurekaNodes       : The replica size seems to be empty. Check the route 53 DNS Registry
+2026-07-12T00:42:34.642+07:00  INFO 14704 --- [eureka-server] [main] c.n.e.registry.AbstractInstanceRegistry  : Finished initializing remote region registries. All known remote regions: []
+2026-07-12T00:42:34.643+07:00  INFO 14704 --- [eureka-server] [main] c.n.eureka.DefaultEurekaServerContext    : Initialized
+2026-07-12T00:42:34.803+07:00  INFO 14704 --- [eureka-server] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 18 endpoints beneath base path '/actuator'
+2026-07-12T00:42:34.896+07:00  INFO 14704 --- [eureka-server] [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application EUREKA-SERVER with eureka with status UP
+2026-07-12T00:42:34.911+07:00  INFO 14704 --- [eureka-server] [main] r.server.eureka.EurekaApplicationTests   : Started EurekaApplicationTests in 11.957 seconds (process running for 13.803)
+2026-07-12T00:42:34.911+07:00  INFO 14704 --- [eureka-server] [Thread-12] o.s.c.n.e.server.EurekaServerBootstrap   : isAws returned false
+2026-07-12T00:42:34.914+07:00  INFO 14704 --- [eureka-server] [Thread-12] o.s.c.n.e.server.EurekaServerBootstrap   : Initialized server context
+2026-07-12T00:42:34.914+07:00  INFO 14704 --- [eureka-server] [Thread-12] c.n.e.r.PeerAwareInstanceRegistryImpl    : Got 1 instances from neighboring DS node
+2026-07-12T00:42:34.914+07:00  INFO 14704 --- [eureka-server] [Thread-12] c.n.e.r.PeerAwareInstanceRegistryImpl    : Renew threshold is: 1
+2026-07-12T00:42:34.915+07:00  INFO 14704 --- [eureka-server] [Thread-12] c.n.e.r.PeerAwareInstanceRegistryImpl    : Changing status to UP
+2026-07-12T00:42:34.919+07:00  INFO 14704 --- [eureka-server] [Thread-12] e.s.EurekaServerInitializerConfiguration : Started Eureka Server
+2026-07-12T00:42:35.971+07:00  INFO 14704 --- [eureka-server] [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application EUREKA-SERVER with eureka with status DOWN
+2026-07-12T00:42:35.980+07:00  INFO 14704 --- [eureka-server] [SpringApplicationShutdownHook] o.s.c.n.e.server.EurekaServerBootstrap   : Shutting down Eureka Server..
+2026-07-12T00:42:35.981+07:00  INFO 14704 --- [eureka-server] [SpringApplicationShutdownHook] c.n.eureka.DefaultEurekaServerContext    : Shutting down ...
+2026-07-12T00:42:35.982+07:00  INFO 14704 --- [eureka-server] [SpringApplicationShutdownHook] c.n.eureka.DefaultEurekaServerContext    : Shut down
+2026-07-12T00:42:35.984+07:00  INFO 14704 --- [eureka-server] [SpringApplicationShutdownHook] o.s.c.n.e.server.EurekaServerBootstrap   : Eureka Service is now shutdown...
+2026-07-12T00:42:35.984+07:00  INFO 14704 --- [eureka-server] [SpringApplicationShutdownHook] c.n.eureka.DefaultEurekaServerContext    : Shutting down ...
+2026-07-12T00:42:35.986+07:00  INFO 14704 --- [eureka-server] [SpringApplicationShutdownHook] c.n.eureka.DefaultEurekaServerContext    : Shut down
+2026-07-12T00:42:35.991+07:00  INFO 14704 --- [eureka-server] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2026-07-12T00:42:35.992+07:00  INFO 14704 --- [eureka-server] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2026-07-12T23:21:54.857+07:00  INFO 22212 --- [eureka-server] [main] r.server.eureka.EurekaApplicationTests   : Starting EurekaApplicationTests using Java 21.0.11 with PID 22212 (started by acer in E:\MIKROSERVIS FIX\monitoring\eureka)
+2026-07-12T23:21:54.861+07:00  INFO 22212 --- [eureka-server] [main] r.server.eureka.EurekaApplicationTests   : No active profile set, falling back to 1 default profile: "default"
+2026-07-12T23:21:56.655+07:00  INFO 22212 --- [eureka-server] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=9f31c43e-5658-3611-ab6b-6789acee914a
+2026-07-12T23:21:57.272+07:00  INFO 22212 --- [eureka-server] [main] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2026-07-12T23:21:59.345+07:00  INFO 22212 --- [eureka-server] [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-07-12T23:22:01.063+07:00  INFO 22212 --- [eureka-server] [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-07-12T23:22:01.144+07:00  WARN 22212 --- [eureka-server] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-07-12T23:22:01.504+07:00  INFO 22212 --- [eureka-server] [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-07-12T23:22:01.550+07:00  INFO 22212 --- [eureka-server] [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-07-12T23:22:01.550+07:00  INFO 22212 --- [eureka-server] [main] com.netflix.discovery.DiscoveryClient    : Client configured to neither register nor query for data.
+2026-07-12T23:22:01.554+07:00  INFO 22212 --- [eureka-server] [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1783873321553 with initial instances count: 0
+2026-07-12T23:22:01.612+07:00  INFO 22212 --- [eureka-server] [main] c.n.eureka.DefaultEurekaServerContext    : Initializing ...
+2026-07-12T23:22:01.614+07:00  WARN 22212 --- [eureka-server] [main] c.n.eureka.cluster.PeerEurekaNodes       : The replica size seems to be empty. Check the route 53 DNS Registry
+2026-07-12T23:22:01.626+07:00  INFO 22212 --- [eureka-server] [main] c.n.e.registry.AbstractInstanceRegistry  : Finished initializing remote region registries. All known remote regions: []
+2026-07-12T23:22:01.627+07:00  INFO 22212 --- [eureka-server] [main] c.n.eureka.DefaultEurekaServerContext    : Initialized
+2026-07-12T23:22:01.783+07:00  INFO 22212 --- [eureka-server] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 18 endpoints beneath base path '/actuator'
+2026-07-12T23:22:01.879+07:00  INFO 22212 --- [eureka-server] [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application EUREKA-SERVER with eureka with status UP
+2026-07-12T23:22:01.893+07:00  INFO 22212 --- [eureka-server] [main] r.server.eureka.EurekaApplicationTests   : Started EurekaApplicationTests in 11.876 seconds (process running for 14.113)
+2026-07-12T23:22:01.906+07:00  INFO 22212 --- [eureka-server] [Thread-12] o.s.c.n.e.server.EurekaServerBootstrap   : isAws returned false
+2026-07-12T23:22:01.907+07:00  INFO 22212 --- [eureka-server] [Thread-12] o.s.c.n.e.server.EurekaServerBootstrap   : Initialized server context
+2026-07-12T23:22:01.908+07:00  INFO 22212 --- [eureka-server] [Thread-12] c.n.e.r.PeerAwareInstanceRegistryImpl    : Got 1 instances from neighboring DS node
+2026-07-12T23:22:01.908+07:00  INFO 22212 --- [eureka-server] [Thread-12] c.n.e.r.PeerAwareInstanceRegistryImpl    : Renew threshold is: 1
+2026-07-12T23:22:01.908+07:00  INFO 22212 --- [eureka-server] [Thread-12] c.n.e.r.PeerAwareInstanceRegistryImpl    : Changing status to UP
+2026-07-12T23:22:01.912+07:00  INFO 22212 --- [eureka-server] [Thread-12] e.s.EurekaServerInitializerConfiguration : Started Eureka Server
+2026-07-12T23:22:02.971+07:00  INFO 22212 --- [eureka-server] [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application EUREKA-SERVER with eureka with status DOWN
+2026-07-12T23:22:02.974+07:00  INFO 22212 --- [eureka-server] [SpringApplicationShutdownHook] o.s.c.n.e.server.EurekaServerBootstrap   : Shutting down Eureka Server..
+2026-07-12T23:22:02.975+07:00  INFO 22212 --- [eureka-server] [SpringApplicationShutdownHook] c.n.eureka.DefaultEurekaServerContext    : Shutting down ...
+2026-07-12T23:22:02.976+07:00  INFO 22212 --- [eureka-server] [SpringApplicationShutdownHook] c.n.eureka.DefaultEurekaServerContext    : Shut down
+2026-07-12T23:22:02.977+07:00  INFO 22212 --- [eureka-server] [SpringApplicationShutdownHook] o.s.c.n.e.server.EurekaServerBootstrap   : Eureka Service is now shutdown...
+2026-07-12T23:22:02.977+07:00  INFO 22212 --- [eureka-server] [SpringApplicationShutdownHook] c.n.eureka.DefaultEurekaServerContext    : Shutting down ...
+2026-07-12T23:22:02.979+07:00  INFO 22212 --- [eureka-server] [SpringApplicationShutdownHook] c.n.eureka.DefaultEurekaServerContext    : Shut down
+2026-07-12T23:22:02.988+07:00  INFO 22212 --- [eureka-server] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2026-07-12T23:22:02.989+07:00  INFO 22212 --- [eureka-server] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
